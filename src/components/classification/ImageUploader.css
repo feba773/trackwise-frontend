@@ -1,0 +1,73 @@
+/* src/components/classification/ImageUploader.css */
+
+.uploader-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.uploader-container h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.uploader-container p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Style the file input button */
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.upload-results {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+.preview-section, .result-section {
+  flex-basis: 45%;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.image-preview {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.result-category {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.result-confidence {
+  font-size: 1rem;
+  color: #16a085;
+}

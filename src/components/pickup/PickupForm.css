@@ -1,0 +1,26 @@
+/* src/components/pickup/PickupForm.css */
+
+.pickup-form-container {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.pickup-form {
+  padding: 30px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.pickup-form h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.success-message {
+  color: #27ae60; /* Green */
+  text-align: center;
+  padding: 10px;
+  background-color: #eaf8f1;
+  border-radius: 4px;
+}
